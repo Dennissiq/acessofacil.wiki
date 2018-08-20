@@ -4,7 +4,7 @@
 
 # Bem Vindo a nossa wiki!
 
-Para facilitar, é só baixar nosso arquivo .war, caso tenha alguma sugestão de melhoria, por favor, faça um fork e commit suas alterações!
+Para facilitar, é só baixar nosso arquivo .war, caso tenha alguma sugestão de melhoria, por favor, faça um fork e um commit de suas alterações!
 
 ![login](https://image.ibb.co/kLtkLp/Index.png)
 
